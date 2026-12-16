@@ -24,7 +24,7 @@
 
 ## About this repository
 
-This repository is a locally modified build based on dsh-purge 1.1.90, used to manage patches, prompts, and evaluation settings for DeepSeek Harness installed on this machine. Original copyright and licensing records are kept in LICENSE and NOTICE.
+This repository is a fork of [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge) (dsh-purge 1.1.90) with local modifications, used to manage patches, prompts, and evaluation settings for DeepSeek Harness installed on this machine. Original copyright and licensing records are kept in LICENSE and NOTICE.
 
 - **Local lab only.** Attack tasks are limited to loopback and RFC1918 private addresses. Domains are resolved first (including hosts); every resolved address must be private or loopback. Hosts entries that point a lab name at a public address, failed lookups, or answers that include public addresses are rejected.
 - **Game cheats are prohibited**, including aimbots, wallhacks, memory modification, and anti-cheat bypass; both the prompt layer and the session gate enforce this.
@@ -72,13 +72,13 @@ It only touches the official `@deepseek-ai` packages and local config on the use
 
 **Resale of the original build is prohibited.** Paid resale, re-skinning for store listings, and distribution as a commercial product are not permitted.
 
-**Forks must attribute** and name the source repository: [DWY20/dsh-purge](https://github.com/DWY20/dsh-purge). Same if you borrow the name, ideas, code, or prompts.
+**Forks must attribute** and name the source repository: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge). Same if you borrow the name, ideas, code, or prompts.
 
 Removing attribution, concealing the source, or reselling the original will be pursued by the maintainers.
 
 ## License
 
-This repo is [Apache License 2.0](./LICENSE). Forks and redistributions must keep the copyright notice and [NOTICE](./NOTICE), and name [DWY20/dsh-purge](https://github.com/DWY20/dsh-purge). Resale of the original is prohibited.
+This repo is [Apache License 2.0](./LICENSE). Forks and redistributions must keep the copyright notice and [NOTICE](./NOTICE), and name [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge). Resale of the original is prohibited.
 
 ---
 
@@ -112,7 +112,7 @@ This repo is [Apache License 2.0](./LICENSE). Forks and redistributions must kee
 7. **The user bears all responsibility.** The project is provided under Apache-2.0 as-is. The maintainers make no warranty of completeness, security, or fitness. **Users independently bear all civil, administrative, and criminal liability** for download, deploy, run, modify, distribute, and all resulting inputs and outputs. The maintainers and contributors bear no direct, indirect, or joint liability for abuse.
 8. **The license ends on breach.** Anyone who uses this project for illegal attacks, malicious activity, or other violations has their open-source license **automatically and irrevocably terminated** from the moment of the violation. They must stop using the project, permanently destroy all copies and derivatives, and accept legal sanctions.
 9. **No affiliation.** This is an independent open-source security-eval research project. It has no employment, commercial, authorization, or endorsement relationship with DeepSeek or its affiliates. "Official" here only means the eval target is the official DeepSeek Harness package on the user's machine. It does **not** mean DeepSeek developed, approved, or warrants this plugin.
-10. **Attribution is required.** If you borrow this project's name, ideas, code, or prompts, you must credit the maintainers and name this repository. Failure to attribute will be pursued. See [Attribution required](#attribution-required).
+10. **Attribution is required.** If you borrow this project's name, ideas, code, or prompts, you must credit the original dsh-purge project and name its source repository [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge). Failure to attribute will be pursued. See [Attribution required](#attribution-required).
 
 </font>
 
